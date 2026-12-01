@@ -19,8 +19,8 @@ public partial class Form2 : Form
 
     private void button2_Click(object? sender, EventArgs e)
     {
-        // Базовый цвет фона формы
-        this.BackColor = Color.LightGray;
+        // Выбор цвета фона в ветке master
+        this.BackColor = Color.Red;
     }
 
     private void Form2_FormClosed(object? sender, FormClosedEventArgs e)
