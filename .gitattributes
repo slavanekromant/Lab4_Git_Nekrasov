@@ -1,0 +1,36 @@
+## =====================================================================
+## Настройка типов импортируемых файлов и окончаний строк (.gitattributes)
+## Лабораторная работа №4 — Некрасов
+## =====================================================================
+
+# Автоматическое определение текстовых файлов и нормализация окончаний строк
+* text=auto
+
+# Исходный код C# и файлы проектов Visual Studio (CRLF для Windows/VS)
+*.cs     text diff=csharp eol=crlf
+*.csproj text eol=crlf
+*.sln    text eol=crlf
+*.resx   text eol=crlf
+*.config text eol=crlf
+*.xml    text eol=crlf
+*.json   text eol=crlf
+
+# Документация и скрипты
+*.md     text eol=lf
+*.txt    text eol=lf
+*.sh     text eol=lf
+*.bat    text eol=crlf
+*.ps1    text eol=crlf
+
+# Бинарные файлы (изображения, иконки, архивы, сборки — не преобразовывать EOL)
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.bmp    binary
+*.dll    binary
+*.exe    binary
+*.zip    binary
+*.docx   binary
+*.pdf    binary
