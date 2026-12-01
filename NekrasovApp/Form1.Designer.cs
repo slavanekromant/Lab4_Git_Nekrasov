@@ -65,7 +65,7 @@ partial class Form1
         btnGoToForm2.Font = new Font("Segoe UI", 10F);
         btnGoToForm2.Location = new Point(30, 135);
         btnGoToForm2.Name = "btnGoToForm2";
-        btnGoToForm2.Size = new Size(260, 44);
+        btnGoToForm2.Size = new Size(320, 46);
         btnGoToForm2.TabIndex = 3;
         btnGoToForm2.Text = "Перейти на Form2 (Ветка Addfunction)";
         btnGoToForm2.UseVisualStyleBackColor = true;
@@ -73,9 +73,9 @@ partial class Form1
 
         // btnChangeBg
         btnChangeBg.Font = new Font("Segoe UI", 10F);
-        btnChangeBg.Location = new Point(310, 135);
+        btnChangeBg.Location = new Point(370, 135);
         btnChangeBg.Name = "btnChangeBg";
-        btnChangeBg.Size = new Size(260, 44);
+        btnChangeBg.Size = new Size(320, 46);
         btnChangeBg.TabIndex = 4;
         btnChangeBg.Text = "Изменить фон Form1";
         btnChangeBg.UseVisualStyleBackColor = true;
@@ -83,9 +83,9 @@ partial class Form1
 
         // btnOpenAuth
         btnOpenAuth.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-        btnOpenAuth.Location = new Point(30, 198);
+        btnOpenAuth.Location = new Point(30, 200);
         btnOpenAuth.Name = "btnOpenAuth";
-        btnOpenAuth.Size = new Size(260, 46);
+        btnOpenAuth.Size = new Size(320, 46);
         btnOpenAuth.TabIndex = 5;
         btnOpenAuth.Text = "Авторизация (Некрасов)";
         btnOpenAuth.UseVisualStyleBackColor = true;
@@ -93,9 +93,9 @@ partial class Form1
 
         // btnOpenQuiz
         btnOpenQuiz.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-        btnOpenQuiz.Location = new Point(310, 198);
+        btnOpenQuiz.Location = new Point(370, 200);
         btnOpenQuiz.Name = "btnOpenQuiz";
-        btnOpenQuiz.Size = new Size(260, 46);
+        btnOpenQuiz.Size = new Size(320, 46);
         btnOpenQuiz.TabIndex = 6;
         btnOpenQuiz.Text = "Тест по Git (Долгополов В.)";
         btnOpenQuiz.UseVisualStyleBackColor = true;
@@ -103,7 +103,7 @@ partial class Form1
 
         // Form1
         AutoScaleMode = AutoScaleMode.Font;
-        ClientSize = new Size(610, 290);
+        ClientSize = new Size(720, 290);
         Controls.Add(lblTitle);
         Controls.Add(lblTeam);
         Controls.Add(lblStatus);

@@ -40,7 +40,7 @@ partial class Form2
         button1.Font = new Font("Segoe UI", 10F);
         button1.Location = new Point(30, 85);
         button1.Name = "button1";
-        button1.Size = new Size(280, 42);
+        button1.Size = new Size(360, 44);
         button1.TabIndex = 1;
         button1.Text = "Вернуться на Form1 (Зелёный фон)";
         button1.UseVisualStyleBackColor = true;
@@ -50,7 +50,7 @@ partial class Form2
         button2.Font = new Font("Segoe UI", 10F);
         button2.Location = new Point(30, 145);
         button2.Name = "button2";
-        button2.Size = new Size(280, 42);
+        button2.Size = new Size(360, 44);
         button2.TabIndex = 2;
         button2.Text = "Изменить цвет фона Form2";
         button2.UseVisualStyleBackColor = true;
