@@ -2,10 +2,11 @@ namespace NekrasovApp;
 
 partial class Form2
 {
-    private System.ComponentModel.IContainer? components = null;
+    private System.ComponentModel.IContainer components = null!;
     private Label lblForm2Title = null!;
     private Button button1 = null!;
     private Button button2 = null!;
+    private CheckBox checkBoxColorMode = null!;
 
     protected override void Dispose(bool disposing)
     {
@@ -23,6 +24,7 @@ partial class Form2
         lblForm2Title = new Label();
         button1 = new Button();
         button2 = new Button();
+        checkBoxColorMode = new CheckBox();
         SuspendLayout();
 
         // lblForm2Title
@@ -38,7 +40,7 @@ partial class Form2
         button1.Font = new Font("Segoe UI", 10F);
         button1.Location = new Point(30, 85);
         button1.Name = "button1";
-        button1.Size = new Size(250, 42);
+        button1.Size = new Size(280, 42);
         button1.TabIndex = 1;
         button1.Text = "Вернуться на Form1 (Зелёный фон)";
         button1.UseVisualStyleBackColor = true;
@@ -48,11 +50,21 @@ partial class Form2
         button2.Font = new Font("Segoe UI", 10F);
         button2.Location = new Point(30, 145);
         button2.Name = "button2";
-        button2.Size = new Size(250, 42);
+        button2.Size = new Size(280, 42);
         button2.TabIndex = 2;
         button2.Text = "Изменить цвет фона Form2";
         button2.UseVisualStyleBackColor = true;
         button2.Click += button2_Click;
+
+        // checkBoxColorMode
+        checkBoxColorMode.AutoSize = true;
+        checkBoxColorMode.Font = new Font("Segoe UI", 10F);
+        checkBoxColorMode.Location = new Point(30, 210);
+        checkBoxColorMode.Name = "checkBoxColorMode";
+        checkBoxColorMode.Size = new Size(290, 27);
+        checkBoxColorMode.TabIndex = 3;
+        checkBoxColorMode.Text = "Включить альтернативный цвет (Beige)";
+        checkBoxColorMode.UseVisualStyleBackColor = true;
 
         // Form2
         AutoScaleMode = AutoScaleMode.Font;
@@ -60,6 +72,7 @@ partial class Form2
         Controls.Add(lblForm2Title);
         Controls.Add(button1);
         Controls.Add(button2);
+        Controls.Add(checkBoxColorMode);
         Name = "Form2";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "Form2 — Работа с ветками Git";

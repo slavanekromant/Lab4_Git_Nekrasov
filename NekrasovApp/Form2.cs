@@ -19,8 +19,8 @@ public partial class Form2 : Form
 
     private void button2_Click(object? sender, EventArgs e)
     {
-        // Выбор цвета фона в ветке master
-        this.BackColor = Color.Red;
+        // Разрешение конфликта слияния: сохранены оба варианта (master и Addfunction)
+        this.BackColor = checkBoxColorMode.Checked ? Color.Beige : Color.Red;
     }
 
     private void Form2_FormClosed(object? sender, FormClosedEventArgs e)
