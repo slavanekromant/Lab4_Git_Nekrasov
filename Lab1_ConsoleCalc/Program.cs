@@ -5,14 +5,17 @@ class Program
     static void Main()
     {
         Console.WriteLine("=== Лабораторная работа №1: Консольный калькулятор (Некрасов) ===");
-        Console.Write("Введите первое число: ");
-        double a = double.Parse(Console.ReadLine() ?? "0");
 
-        Console.Write("Введите операцию (+, -, *, /): ");
-        string op = Console.ReadLine() ?? "+";
+        if (!TryReadDouble("Введите первое число: ", out double a)) return;
+        Console.Write("Введите операцию (+, -, *, /, ^): ");
+        string op = (Console.ReadLine() ?? "+").Trim();
+        if (!TryReadDouble("Введите второе число: ", out double b)) return;
 
-        Console.Write("Введите второе число: ");
-        double b = double.Parse(Console.ReadLine() ?? "0");
+        if (op == "/" && b == 0)
+        {
+            Console.WriteLine("Ошибка: деление на ноль запрещено!");
+            return;
+        }
 
         double result = op switch
         {
@@ -20,9 +23,18 @@ class Program
             "-" => a - b,
             "*" => a * b,
             "/" => a / b,
-            _ => 0
+            "^" => Math.Pow(a, b),
+            _ => throw new InvalidOperationException($"Неизвестная операция: {op}")
         };
 
-        Console.WriteLine($"Результат: {a} {op} {b} = {result}");
+        Console.WriteLine($"Результат: {a} {op} {b} = {result:F4}");
+    }
+
+    static bool TryReadDouble(string prompt, out double value)
+    {
+        Console.Write(prompt);
+        if (double.TryParse(Console.ReadLine(), out value)) return true;
+        Console.WriteLine("Ошибка ввода числа.");
+        return false;
     }
 }
