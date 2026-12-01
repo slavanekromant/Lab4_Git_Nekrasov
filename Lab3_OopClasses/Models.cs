@@ -14,3 +14,11 @@ public class Student(string fullName, string group, double averageGrade) : Perso
     public override string GetInfo() =>
         $"Студент: {FullName}, группа {Group}, средний балл: {AverageGrade:F2}";
 }
+
+public class Teacher(string fullName, string subject) : Person(fullName)
+{
+    public string Subject { get; } = subject;
+
+    public override string GetInfo() =>
+        $"Преподаватель: {FullName}, дисциплина: {Subject}";
+}
