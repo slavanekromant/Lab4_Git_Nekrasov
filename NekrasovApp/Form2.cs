@@ -19,8 +19,8 @@ public partial class Form2 : Form
 
     private void button2_Click(object? sender, EventArgs e)
     {
-        // Изменение цвета фона на Aqua (ветка Addfunction)
-        this.BackColor = Color.Aqua;
+        // Выбор цвета фона в ветке Addfunction
+        this.BackColor = Color.Beige;
     }
 
     private void Form2_FormClosed(object? sender, FormClosedEventArgs e)
