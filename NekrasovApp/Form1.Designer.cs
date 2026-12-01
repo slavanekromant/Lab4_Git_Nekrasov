@@ -2,7 +2,7 @@
 
 partial class Form1
 {
-    private System.ComponentModel.IContainer? components = null;
+    private System.ComponentModel.IContainer components = null!;
     private Label lblTitle = null!;
     private Label lblStatus = null!;
     private Button btnGoToForm2 = null!;

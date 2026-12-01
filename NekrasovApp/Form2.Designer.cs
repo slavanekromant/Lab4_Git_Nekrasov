@@ -2,7 +2,7 @@ namespace NekrasovApp;
 
 partial class Form2
 {
-    private System.ComponentModel.IContainer? components = null;
+    private System.ComponentModel.IContainer components = null!;
     private Label lblForm2Title = null!;
     private Button button1 = null!;
     private Button button2 = null!;
